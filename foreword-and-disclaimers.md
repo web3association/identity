@@ -1,12 +1,6 @@
----
-description: >-
-  Why these pages were written, the proposals they put forward, and how to read
-  and challenge them.
----
-
 # Foreword and disclaimers
 
-## **Foreword**
+## Foreword
 
 Identity systems will be a foundational part of the move from legacy digital systems to new ones, and self-sovereign identity should make up a growing share of those new systems. These pages were written for that reason.
 
@@ -20,7 +14,7 @@ _George Lovegrove_
 
 
 
-## **Disclaimers**
+## Disclaimers
 
 These pages were created using language models, guided by my own suggestions about which ideas and concepts needed to be covered.
 

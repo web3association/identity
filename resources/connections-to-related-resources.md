@@ -1,9 +1,3 @@
----
-description: >-
-  How identity connects to the Politics2, Economy2 and Web3 Treasuries
-  resources, with one shared problem for each.
----
-
 # Connections to related resources
 
 Identity connects to related resources on three websites. Each connection below is anchored in a specific problem that the other resource raises.
@@ -13,7 +7,7 @@ Identity connects to related resources on three websites. Each connection below 
 ## Politics2
 
 * [**Nationalism**](https://docs.nationalism.io) compares civic, cultural and ancestral models of national membership and argues for local and regional solutions, so that no group's preference is imposed on another. Its question of which decisions communities should control leads to the question here of who may take part, in [who can vote in which decisions?](../identity-and-political-governance/who-can-vote-in-which-decisions.md) and [local and regional choice within a nation](../identity-and-political-governance/local-and-regional-choice-within-a-nation.md). Its page on digital identity, consultation and democratic participation is a starting point for both.
-* **Law** sets out the reasoning behind good law, including due process, appeals and how to choose the right level for a decision. Errors and appeals in identity systems apply its principles of due process, as [when a decision is wrong](../rights-risks-and-safeguards/errors-appeals-and-redress.md) and [who governs the identity system?](../rights-risks-and-safeguards/who-governs-the-identity-system.md) show.
+* [**Law**](https://law.politics2.org) sets out the reasoning behind good law, including due process, appeals and how to choose the right level for a decision. Errors and appeals in identity systems apply its principles of due process, as [when a decision is wrong](../rights-risks-and-safeguards/errors-appeals-and-redress.md) and [who governs the identity system?](../rights-risks-and-safeguards/who-governs-the-identity-system.md) show.
 
 
 
