@@ -5,8 +5,6 @@ description: "Five models tested on the same five tasks, and how they can be com
 
 Christopher Allen's 2016 essay "The Path to Self-Sovereign Identity" described four stages in the development of online identity: centralised, federated, user-centric and self-sovereign. Community vouching runs alongside all of them. Comparing the five on the same everyday tasks shows where each works and where it fails.
 
-
-
 ## The five models
 
 * **Centralised.** One authority issues and keeps the record, such as a civil register or a single website's accounts.
@@ -14,8 +12,6 @@ Christopher Allen's 2016 essay "The Path to Self-Sovereign Identity" described f
 * **User-centric.** People manage how their identity is shared across services, through standards that let them choose a provider and approve what is passed on. OpenID was an early example.
 * **Self-sovereign.** People hold credentials from many issuers and present them directly to verifiers, without an intermediary.
 * **Community vouching.** People who know someone attest to facts about them.
-
-
 
 ## Five tasks
 
@@ -27,16 +23,12 @@ Christopher Allen's 2016 essay "The Path to Self-Sovereign Identity" described f
 | Recover access     | Go back to the authority             | The provider's recovery process                  | The provider's recovery process         | Issuers reissue, and social recovery restores keys | Ask attesters to vouch again         |
 | Challenge an error | Complain to the authority            | Complain to the provider                         | Complain to the provider                | Ask the issuer to correct and reissue              | Ask the community to review          |
 
-
-
 ## Compared on what matters
 
 * **Privacy.** Strongest in self-sovereign designs that present one fact without contacting the issuer, and weakest in federated systems where the provider sees every sign-in.
 * **Cost.** Federated logins are cheap for services. Central registers are expensive to build but cheap to reuse. Self-sovereign systems shift some cost to wallets and to issuers' infrastructure. Community vouching costs participants' time.
 * **Resilience.** Centralised and federated systems fail all at once when the authority or provider fails. Self-sovereign and vouching systems fail in smaller pieces.
 * **Inclusion.** Community vouching reaches people with no documents. Self-sovereign and federated systems exclude people without smartphones unless they keep non-digital routes.
-
-
 
 ## Combining models
 

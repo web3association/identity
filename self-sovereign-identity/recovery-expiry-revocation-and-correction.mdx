@@ -5,8 +5,6 @@ description: "A lost phone, a house move, an expired term and a credential issue
 
 Credentials change. People lose phones, move house, finish terms of office and find mistakes in their records. A system that handles these well earns trust. One that handles them badly excludes people at the moments they most need help.
 
-
-
 ## Four situations
 
 | Situation                                             | Who makes the change                               | What happens to the old credential                             | How the holder can challenge it                                |
@@ -15,8 +13,6 @@ Credentials change. People lose phones, move house, finish terms of office and f
 | Alice moves to another region                         | Her new council issues a new credential            | It expires, or the old council revokes it                      | Show evidence of the moving date if two votes overlap          |
 | Alice's year overseeing the cooperative's agents ends | Nobody, because the credential states its end date | It still proves she held the role, but no longer grants access | Ask the cooperative to correct the dates if they are wrong     |
 | The council records the wrong address                 | The council corrects it and reissues               | Revoked and replaced                                           | Ask for review by someone independent of the original decision |
-
-
 
 ## Recovering access
 
@@ -27,13 +23,9 @@ A credential lives in a wallet protected by keys. If the keys are lost, so is th
 * **Backups.** Encrypted copies held by Alice herself, or by a service she chooses.
 * **Assisted access.** For people who cannot manage keys, a trusted intermediary such as a council office or a charity can hold credentials on their behalf, with clear limits and a record of each use.
 
-
-
 ## Restoring access without a second entitlement
 
 Recovery creates a risk. If a lost credential can be replaced, a dishonest person could claim to have lost one and end up with two. The answer is to tie entitlements to the person's entry in the register rather than to the credential. When Alice's replacement is issued, it produces the same codes as the old one for the same purposes, as described in [counting each person once](/self-sovereign-identity/counting-each-person-once). If she has already voted in a consultation, she cannot vote again with the replacement, and the old credential is revoked so it cannot be used either.
-
-
 
 ## Expiry and revocation
 
@@ -41,8 +33,6 @@ Recovery creates a risk. If a lost credential can be replaced, a dishonest perso
 * **Revocation** suits facts that change unpredictably, such as a credential issued in error, a stolen key or a withdrawn licence. Verifiers check a published revocation list, ideally in a way that does not tell the issuer which credential they are checking.
 
 Expiry is gentler, because the holder knows in advance. Revocation needs safeguards: notice to the holder, reasons, and a way to challenge a revocation that was itself a mistake.
-
-
 
 ## When losing a credential would cost a right
 
