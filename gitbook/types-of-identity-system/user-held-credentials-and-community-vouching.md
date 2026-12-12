@@ -8,7 +8,7 @@ description: >-
 
 Two other approaches spread the work of recognition more widely. In one, people hold their own credentials and present them when needed. In the other, people vouch for one another.
 
-
+<br>
 
 ## Credentials people hold themselves
 
@@ -21,7 +21,7 @@ A paper certificate already works this way. A university awards a degree certifi
 
 This is the basis of self-sovereign identity, explained in [what self-sovereign identity is and how it works](../self-sovereign-identity/what-self-sovereign-identity-is-and-how-it-works.md).
 
-
+<br>
 
 ## Community vouching
 
@@ -34,7 +34,7 @@ In community vouching, people who know someone attest to facts about them. A pro
 
 Vouching reaches people no institution has recorded, draws on real knowledge and needs no single gatekeeper. It also favours people with large or well-connected networks, is open to collusion by groups vouching for fake members, is hard to extend beyond communities whose members know each other, and puts pressure on the people asked to vouch.
 
-
+<br>
 
 ## Different sources, different claims
 

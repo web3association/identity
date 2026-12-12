@@ -8,13 +8,13 @@ description: >-
 
 Self-sovereign identity describes systems in which people hold credentials about themselves and decide when to present them, rather than relying on an intermediary to vouch for them each time.
 
-
+<br>
 
 ## Principles
 
 Christopher Allen's 2016 essay set out ten principles. A person's identity should exist independently of any one issuer, be controlled by the person, give them access to their own data, rely on transparent systems, last over time, move between services, work across systems, be used only with their consent, disclose the minimum needed, and protect their rights when these conflict with the needs of the system.
 
-
+<br>
 
 ## What self-sovereign means, and what it does not
 
@@ -24,7 +24,7 @@ It also does not mean that people are on their own. Issuers can still revoke a c
 
 What it does mean is that the person, not an intermediary, decides when to present a credential and to whom, and that presenting it need not tell the issuer.
 
-
+<br>
 
 ## Issuers, holders and verifiers
 
@@ -34,7 +34,7 @@ What it does mean is that the person, not an intermediary, decides when to prese
 
 The verifier checks the council's signature using the council's public key, published in a registry the verifier trusts. If the council has revoked the credential, perhaps because Alice has moved away, the verifier can check a revocation list without telling the council which credential it is checking.
 
-
+<br>
 
 ## The parts
 
@@ -43,7 +43,7 @@ The verifier checks the council's signature using the council's public key, publ
 * **Decentralised identifiers** are identifiers that a person or organisation controls without a central registry, also standardised by the World Wide Web Consortium. Issuers often publish one. Holders can use a different one with each verifier so that their activity is not linked.
 * **Registries** publish issuers' public keys, their accreditation and their revocation lists. A registry can be run by a government, a professional body or a network, or held on a public ledger.
 
-
+<br>
 
 ## Three kinds of issuer
 
@@ -51,7 +51,7 @@ The verifier checks the council's signature using the council's public key, publ
 * **Peers** issue attestations: a colleague confirms that Alice mentored them, or a reviewer confirms that her work met the standard. [Records of work and a reputation that travels](../identity-reputation-and-collateral/records-of-work-and-a-reputation-that-travels.md) looks at these.
 * **Automatic sources** issue credentials from verifiable digital records, such as a code repository confirming who made a change, or a network confirming that a payment was made.
 
-
+<br>
 
 ## Only as good as the check behind it
 

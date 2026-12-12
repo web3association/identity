@@ -8,7 +8,7 @@ description: >-
 
 Europe is moving from national logins to credential wallets that people hold themselves. The European Union and Switzerland have both passed laws for wallets that combine credentials issued by the state with control by the holder. Both are described as they stood in 2025.
 
-
+<br>
 
 ## The European Digital Identity Wallet
 
@@ -23,7 +23,7 @@ Regulation (EU) 2024/1183, which revised the earlier eIDAS regulation, requires 
 
 The regulation includes several safeguards discussed in these pages. Organisations that want to request data must register and state what they intend to ask for, holders can see a record of what they have shared, and the design should prevent issuers from tracking where credentials are used. Large-scale pilots since 2023 have tested uses such as opening bank accounts, travelling, proving qualifications and making payments.
 
-
+<br>
 
 ## Switzerland's e-ID
 
@@ -36,7 +36,7 @@ The regulation includes several safeguards discussed in these pages. Organisatio
 
 In 2021 Swiss voters rejected, by a large margin, a law under which private companies would have issued electronic identities. The government then designed a new e-ID to be issued by the state, free and voluntary, held by the person in a wallet app, and built on data minimisation and decentralised storage. A referendum on the new law in September 2025 approved it by a very narrow majority. The same infrastructure is designed to let other issuers provide credentials too.
 
-
+<br>
 
 ## Lessons for a regional pilot
 

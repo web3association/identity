@@ -8,13 +8,13 @@ description: >-
 
 The proposals in these pages rely on records: credentials, reviews, attestations and guarantees. Records make people accountable for their commitments. They can also be combined, shared and used to control people. The difference lies in a few safeguards.
 
-
+<br>
 
 ## What a social credit system does
 
 China's social credit system is often described as a single national score, but in practice it is a patchwork of government and commercial schemes. Its best-known element is a set of blacklists, such as the courts' list of people who fail to comply with judgements, which can stop those listed from buying plane and high-speed train tickets. The concern is not the record of an unpaid judgement, which many countries keep, but its use to restrict unrelated parts of a person's life.
 
-
+<br>
 
 ## What stops a local dispute following someone everywhere
 
@@ -27,7 +27,7 @@ Suppose Alice falls out with a landlord over a deposit. Without safeguards, a re
 * **Expiry.** Records fade or expire, so people can rebuild trust. Many legal systems already treat minor convictions this way; in the United Kingdom, for example, many become spent after a set period.
 * **Due process.** Any decision that costs someone a right or an opportunity needs notice, reasons and an independent appeal.
 
-
+<br>
 
 ## How voluntary is it really?
 
@@ -39,7 +39,7 @@ A system described as voluntary can become compulsory in practice. If every land
 
 Where essential opportunities depend on joining, the safeguards need to be stronger, and the law may need to limit who can demand which credentials.
 
-
+<br>
 
 ## Accountability worth keeping
 

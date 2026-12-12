@@ -8,7 +8,7 @@ description: >-
 
 People hold many identities at once. Some they choose, some are given to them, and some are recorded by institutions whether they like it or not. Each kind answers a different question and is recognised by different people.
 
-
+<br>
 
 ## The main kinds
 
@@ -21,7 +21,7 @@ People hold many identities at once. Some they choose, some are given to them, a
 * **Financial identity.** Credit history, bank accounts and the other records lenders use to judge risk.
 * **Digital identity.** Accounts, profiles, keys and credentials used online, which may represent any of the others.
 
-
+<br>
 
 ## Chosen identities and assigned statuses
 
@@ -29,7 +29,7 @@ Some identities are chosen: joining a club, adopting a pseudonym, taking up a fa
 
 The difference matters for identity systems. A chosen identity can usually be kept private, shared selectively or dropped. An assigned status often follows a person whatever they would prefer, and the institution that assigns it holds power over them. Systems that let assigned statuses spread into unrelated parts of life turn useful records into tools of control, as [accountability without a social credit system](../identity-reputation-and-collateral/accountability-without-a-social-credit-system.md) explains.
 
-
+<br>
 
 ## Belonging, citizenship and the right to vote
 
@@ -42,7 +42,7 @@ Maria has lived in the same town for fifteen years. She works there, her childre
 
 Belonging, citizenship and eligibility to vote are different questions, and each community answers them by its own rules. [Who can vote in which decisions?](../identity-and-political-governance/who-can-vote-in-which-decisions.md) looks at who sets those rules, and [local and regional choice within a nation](../identity-and-political-governance/local-and-regional-choice-within-a-nation.md) at how one person can belong to several communities at once.
 
-
+<br>
 
 ## Why the distinctions matter
 

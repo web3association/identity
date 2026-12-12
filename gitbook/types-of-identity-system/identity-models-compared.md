@@ -6,7 +6,7 @@ description: Five models tested on the same five tasks, and how they can be comb
 
 Christopher Allen's 2016 essay "The Path to Self-Sovereign Identity" described four stages in the development of online identity: centralised, federated, user-centric and self-sovereign. Community vouching runs alongside all of them. Comparing the five on the same everyday tasks shows where each works and where it fails.
 
-
+<br>
 
 ## The five models
 
@@ -16,7 +16,7 @@ Christopher Allen's 2016 essay "The Path to Self-Sovereign Identity" described f
 * **Self-sovereign.** People hold credentials from many issuers and present them directly to verifiers, without an intermediary.
 * **Community vouching.** People who know someone attest to facts about them.
 
-
+<br>
 
 ## Five tasks
 
@@ -28,7 +28,7 @@ Christopher Allen's 2016 essay "The Path to Self-Sovereign Identity" described f
 | Recover access     | Go back to the authority             | The provider's recovery process                  | The provider's recovery process         | Issuers reissue, and social recovery restores keys | Ask attesters to vouch again         |
 | Challenge an error | Complain to the authority            | Complain to the provider                         | Complain to the provider                | Ask the issuer to correct and reissue              | Ask the community to review          |
 
-
+<br>
 
 ## Compared on what matters
 
@@ -37,7 +37,7 @@ Christopher Allen's 2016 essay "The Path to Self-Sovereign Identity" described f
 * **Resilience.** Centralised and federated systems fail all at once when the authority or provider fails. Self-sovereign and vouching systems fail in smaller pieces.
 * **Inclusion.** Community vouching reaches people with no documents. Self-sovereign and federated systems exclude people without smartphones unless they keep non-digital routes.
 
-
+<br>
 
 ## Combining models
 

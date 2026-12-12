@@ -8,7 +8,7 @@ description: >-
 
 Every identity system makes mistakes. People are wrongly excluded, wrongly accused and wrongly charged. What matters is how quickly a mistake is found, who can put it right, and what remedy is left if it cannot be undone. The Law pages on due process set out the general safeguards, and the three cases below apply them.
 
-
+<br>
 
 ## Alice is removed from the roll
 
@@ -20,7 +20,7 @@ Two days before the park consultation closes, Alice finds that she can no longer
 * **Independent review.** If the council refuses, someone independent of the original decision should hear her case.
 * **Remedy afterwards.** If her vote was lost and the result was close, the remedy might be a fresh vote. Otherwise it is an apology, a corrected record and a change to the process that caused the error.
 
-
+<br>
 
 ## A false review blocks a reappointment
 
@@ -31,7 +31,7 @@ Someone appointed to oversee a cooperative's AI agents is refused reappointment 
 * A reviewer independent of both parties should decide.
 * If the review was false, it should be removed, its author penalised and the reappointment decision retaken, and any pay lost may be owed.
 
-
+<br>
 
 ## A disputed claim on Ben's guarantee
 
@@ -41,7 +41,7 @@ At the end of Alice's tenancy, the landlord claims £100 from Ben's guarantee fo
 * The check-in and check-out reports are compared.
 * The adjudicator decides, and Ben pays only if the claim is upheld, and never more than £100.
 
-
+<br>
 
 ## Tests for any appeal process
 

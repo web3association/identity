@@ -8,7 +8,7 @@ description: >-
 
 New identity systems face a chicken-and-egg problem. People will not hold credentials that nobody accepts, and verifiers will not accept credentials that nobody holds. Two routes can break the deadlock, and each strengthens the other.
 
-
+<br>
 
 ## Two starting points compared
 
@@ -19,19 +19,19 @@ New identity systems face a chicken-and-egg problem. People will not hold creden
 | Evidence already available                           | Membership records, appointment votes and agents' activity logs             | The electoral roll and council tax records                   |
 | Why another organisation would accept the credential | It shows that members appointed the holder and reviewed their oversight     | It shows that a public authority checked residence           |
 
-
+<br>
 
 ## The AI agent route
 
 Organisations that let AI agents act for them have a direct reason to use credentials. Suppliers, banks and public services will increasingly want to know which accountable person stands behind an agent and what it may do. Each organisation that adopts mandate credentials issues role credentials to the people who oversee its agents, and those people carry them to their next role. That gives a route that grows from the bottom up without waiting for governments.
 
-
+<br>
 
 ## The community route
 
 Councils, regions and organisations can run pilots: an advisory consultation, a members' vote or a library card. Each issuer starts from records it already keeps, so the first credentials are cheap to issue. Local pilots test inclusion, recovery and cost with real residents, as [a worked pilot](a-worked-pilot.md) describes.
 
-
+<br>
 
 ## Issuing the first credentials
 
@@ -44,7 +44,7 @@ Both routes start from evidence that already exists:
 
 Credentials should follow common standards from the start, so that those issued on one route can be accepted on the other.
 
-
+<br>
 
 ## How the routes strengthen each other
 

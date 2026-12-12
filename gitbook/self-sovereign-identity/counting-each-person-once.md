@@ -9,7 +9,7 @@ description: >-
 
 Some decisions must count each person once: a vote, a consultation response, a one-off payment. The simplest way is to rely on a register the community already keeps. A council's register of residents, an electoral roll or an organisation's membership list already records each person once, and a credential issued from it carries that over. Other methods exist, and each trades one risk against another.
 
-
+<br>
 
 ## Methods compared
 
@@ -21,7 +21,7 @@ Some decisions must count each person once: a vote, a consultation response, a o
 | In-person enrolment | People attend events at the same time, so no one can be in two places | People who cannot travel or attend                                         | Attend again                                         | Strong if no record is kept                                    | Organising the events                   |
 | Puzzles             | Little, because automated solvers now pass many                       | Few                                                                        | Easy                                                 | Strong                                                         | Low                                     |
 
-
+<br>
 
 ## What each method shows
 
@@ -33,7 +33,7 @@ Some decisions must count each person once: a vote, a consultation response, a o
 
 Methods can be combined so that each covers the others' gaps. A person might be accepted after a document check or, failing that, with vouching from three established members.
 
-
+<br>
 
 ## Uniqueness needs a purpose and a boundary
 
@@ -43,7 +43,7 @@ Take the park consultation. Alice's residency credential comes from the council'
 
 The same technique gives one vote per referendum, one response per survey or one payment per programme, without any number that follows the person everywhere. [A simple worked example](../introduction/a-simple-worked-example.md) follows Alice through the consultation.
 
-
+<br>
 
 ## What remains hard
 

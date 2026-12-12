@@ -8,7 +8,7 @@ description: >-
 
 Proving eligibility is only the first step of a vote. The ballot must then be cast in secret, counted correctly and protected from anyone trying to pressure or buy it. Identity helps with the first step, and can undermine the others if it is designed carelessly.
 
-
+<br>
 
 ## From eligibility to count
 
@@ -20,7 +20,7 @@ Following Alice's park vote:
 4. **Counting.** Ballots are decrypted and counted in a way that does not reveal which ballot came with which code.
 5. **Checking.** Observers check that every counted ballot came from an eligible voter, that none was counted twice and that the total is right.
 
-
+<br>
 
 ## Who could connect a choice to a voter?
 
@@ -29,13 +29,13 @@ Following Alice's park vote:
 * **The device** Alice uses could be compromised or watched.
 * **People in the room.** Remote voting loses the protection of the polling booth, where nobody can watch a voter mark a ballot.
 
-
+<br>
 
 ## Verifiable results
 
 Paper ballots are trusted partly because people can watch the count. Digital voting needs another way to show that the result is right. End-to-end verifiable systems let each voter check that their ballot was recorded as cast, and let anyone check that the recorded ballots were counted correctly, without revealing how anyone voted. Independent observers, published audit data and a paper record are all part of making a result trusted.
 
-
+<br>
 
 ## Coercion and vote buying
 
@@ -49,7 +49,7 @@ Several designs resist coercion:
 
 None is perfect. Re-voting only helps if the voter has a private moment before the deadline, and hidden key changes depend on whoever runs the count keeping individual votes private.
 
-
+<br>
 
 ## Why identity is not the same as secure voting
 

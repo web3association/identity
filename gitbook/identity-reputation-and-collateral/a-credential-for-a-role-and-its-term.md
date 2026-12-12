@@ -8,7 +8,7 @@ description: >-
 
 Many roles are held for a term. A committee member is elected for two years, a school governor is appointed for four, and increasingly someone is appointed to oversee the AI agents that do an organisation's work. Each holder needs to show that they were chosen, act within their authority, reach the systems they need and, at the end, carry a record of the role elsewhere. A role credential does all of these.
 
-
+<br>
 
 ## Alice's year, from appointment to its end
 
@@ -19,7 +19,7 @@ Many roles are held for a term. A committee member is elected for two years, a s
 5. **Reviews and pay.** Members attest to how well the work was overseen, the committee reviews the agents' records and Alice's sign-offs, and the cooperative pays her against the credential.
 6. **End of term.** The credential's end date passes. It still proves that she held the role, but the agents' mandates lapse and she can no longer sign off payments. If she is appointed again, a new credential is issued.
 
-
+<br>
 
 ## What the credential records
 
@@ -31,7 +31,7 @@ Many roles are held for a term. A committee member is elected for two years, a s
 
 Pay need not be included, or can sit in a separate credential shown only when needed.
 
-
+<br>
 
 ## What the holder can do with it
 
@@ -39,13 +39,13 @@ Pay need not be included, or can sit in a separate credential shown only when ne
 * **Authorise agents.** The holder can give AI agents mandates within the limits of their own credential, and those mandates end when the credential does.
 * **Prove the role elsewhere.** The holder can present the credential, or parts of it, to another organisation or a client.
 
-
+<br>
 
 ## How permissions end
 
 Permissions end when the term ends, when the holder resigns, or when the members revoke the credential for misconduct, with notice, reasons and a route to challenge, as [when a decision is wrong](../rights-risks-and-safeguards/errors-appeals-and-redress.md) describes. Ending permissions automatically avoids a common problem in organisations: people who left long ago, and agents they set up, still holding access to systems and funds.
 
-
+<br>
 
 ## Why this matters for adoption
 

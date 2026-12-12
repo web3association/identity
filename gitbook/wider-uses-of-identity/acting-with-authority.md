@@ -8,7 +8,7 @@ description: >-
 
 Many decisions depend not only on who someone is but on the capacity in which they act. A landholder appealing a valuation, a director signing for a company and a carer acting for a relative each need to show authority to act, not just identity.
 
-
+<br>
 
 ## Six people acting in a capacity
 
@@ -23,7 +23,7 @@ Many decisions depend not only on who someone is but on the capacity in which th
 
 In each case the person proves their capacity rather than their whole identity, and the limits of their authority travel with the credential. The same applies to AI agents acting for people. A mandate credential signed by the person states what the agent may do, up to what amount and until when, so a council or a supplier can accept the agent without accepting anonymous bots, as [bots, AI agents and proof of human participation](../identity-in-the-digital-era/bots-ai-agents-and-proof-of-human-participation.md) discusses.
 
-
+<br>
 
 ## Land and ownership
 
@@ -31,19 +31,19 @@ In each case the person proves their capacity rather than their whole identity, 
 
 Showing who really owns the companies that hold land is a related problem. Registers of beneficial ownership exist in many countries but are often incomplete, and the United Kingdom has begun requiring company directors and people with significant control to verify their identity with Companies House.
 
-
+<br>
 
 ## Organisations and membership
 
 [Contributionism](https://docs.contributionism.io) lets organisations choose their own voting systems and governance, with rights earned through contribution that end after an agreed period. A cooperative or Contributionist organisation can issue membership and voting credentials stating the rights held and when they end, so that members can vote without revealing more than their current right to do so. Spending an organisation's money is a common case. Several people often sign together, each within a limit, and an audit months later must know who held authority on the day. Credentials with start and end dates, and signatures that record which credential was used, let a reviewer check that each payment was approved by people whose authority was current that day.
 
-
+<br>
 
 ## Work, housing and qualifications
 
 Right-to-work checks, professional licences, degrees and references are checked again and again. Credentials issued by the relevant bodies let a worker prove each fact to each employer without handing over copies of documents. The same applies to housing: a tenant can prove occupancy to a utility or a council with a credential from the landlord or the deposit scheme. Roles held for a term, such as overseeing an organisation's AI agents, are covered in [a credential for a role and its term](../identity-reputation-and-collateral/a-credential-for-a-role-and-its-term.md).
 
-
+<br>
 
 ## Withdrawing authority
 

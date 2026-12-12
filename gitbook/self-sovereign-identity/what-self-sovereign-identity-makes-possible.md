@@ -8,7 +8,7 @@ description: >-
 
 Self-sovereign identity is not valuable for its own sake. It is worth adopting where it makes possible something that was too costly, too risky or too easy to abuse before. Each opportunity depends on conditions that do not hold automatically.
 
-
+<br>
 
 ## Checks done once and reused
 
@@ -16,7 +16,7 @@ Today the same facts are checked again and again, by each bank, landlord, employ
 
 This depends on verifiers trusting the issuer's check, which needs shared rules on how issuers are recognised.
 
-
+<br>
 
 ## Lower costs
 
@@ -24,7 +24,7 @@ Reusing checks cuts the cost of each new interaction. The largest savings come w
 
 The savings must exceed the cost of issuing credentials, running wallets and handling recovery. [Could referendums become cheaper and more frequent?](../identity-and-political-governance/could-referendums-become-cheaper-and-more-frequent.md) tests this for local votes.
 
-
+<br>
 
 ## Inclusion
 
@@ -32,7 +32,7 @@ People without conventional documents can be enrolled through vouching or in-per
 
 This only works if non-digital routes and assisted access remain. A system that works only on a smartphone excludes more people than it includes.
 
-
+<br>
 
 ## Portability between communities and networks
 
@@ -40,7 +40,7 @@ A record of a role held in one organisation can be presented to another. A resid
 
 This needs credentials to follow common standards, and verifiers to be willing to recognise issuers outside their own community.
 
-
+<br>
 
 ## A foundation for the rest
 

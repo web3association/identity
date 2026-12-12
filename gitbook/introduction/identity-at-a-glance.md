@@ -10,7 +10,7 @@ A library card is a good place to start. The library recognises a member, accept
 
 Most of what identity systems do can be described in the same terms. Someone checks a fact, a person carries evidence of it, a community decides what evidence it accepts, and someone puts things right when the evidence is wrong.
 
-
+<br>
 
 ## The argument
 
@@ -22,7 +22,7 @@ Most of what identity systems do can be described in the same terms. Someone che
 6. **This opens up new possibilities.** Cheaper and more frequent local votes, delegation to known delegates, records of roles that travel between organisations, AI agents acting within limits set by a known person, smaller deposits for people with good records and capped guarantees between friends. See [could referendums become cheaper and more frequent?](../identity-and-political-governance/could-referendums-become-cheaper-and-more-frequent.md), [a credential for a role and its term](../identity-reputation-and-collateral/a-credential-for-a-role-and-its-term.md) and [vouching and communal collateral](../identity-reputation-and-collateral/vouching-and-communal-collateral.md).
 7. **It needs safeguards.** Records limited to one purpose, offline and assisted routes, timely correction and appeal, and governance that no single issuer controls. See [accountability without a social credit system](../identity-reputation-and-collateral/accountability-without-a-social-credit-system.md) and [when a decision is wrong](../rights-risks-and-safeguards/errors-appeals-and-redress.md).
 
-
+<br>
 
 ## Three questions for every use
 
@@ -41,7 +41,7 @@ Applied to the worked example, the answers differ for each decision:
 | A tenancy deposit                 | Has looked after a previous home, and £100 of the deposit is guaranteed | A former landlord and a colleague                  | A claim on the guarantee, with a way to dispute it                            |
 | An AI assistant renewing a permit | The assistant acts for the permit holder, within limits she set         | Alice, through a mandate credential                | Alice withdraws the mandate, and anything done outside its limits is reversed |
 
-
+<br>
 
 ## What it is not
 

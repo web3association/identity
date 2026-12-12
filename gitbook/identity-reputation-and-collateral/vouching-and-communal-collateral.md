@@ -8,7 +8,7 @@ description: >-
 
 A friend or colleague can lend their credibility, or their money, to someone who lacks enough of either. Vouching backed by a defined stake is one of the oldest forms of collateral, and identity can make it safer and more widely usable.
 
-
+<br>
 
 ## Ben's guarantee
 
@@ -23,7 +23,7 @@ Alice's new landlord asks for a £500 deposit. Ben, a colleague, guarantees £10
 
 Ben's maximum loss is £100, and he knows exactly when his promise ends.
 
-
+<br>
 
 ## References, guarantees and joint liability compared
 
@@ -33,7 +33,7 @@ Ben's maximum loss is £100, and he knows exactly when his promise ends.
 | A capped guarantee | A stated amount                   | Up to that amount                |
 | Joint liability    | A share of the whole group's debt | The full debt, from any member   |
 
-
+<br>
 
 ## Group lending, and why some lenders moved away from it
 
@@ -41,7 +41,7 @@ Microfinance lenders such as Bangladesh's Grameen Bank made group lending famous
 
 Capped individual guarantees keep the benefit of vouching while limiting the burden on each person who vouches.
 
-
+<br>
 
 ## Mutual support and its pressures
 
@@ -53,7 +53,7 @@ A guarantee gives the voucher a reason to support the person they vouched for: B
 
 Safeguards include capping the total any one person can guarantee, a cooling-off period, independent advice for guarantors, and alternatives such as a guarantee fund for people without well-off connections.
 
-
+<br>
 
 ## What identity adds
 

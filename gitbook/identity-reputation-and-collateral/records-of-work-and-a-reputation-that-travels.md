@@ -8,7 +8,7 @@ description: >-
 
 A record of work is valuable to the person who did it and to the organisations they work for. It helps an organisation judge whom to appoint again, and helps the person show their experience elsewhere. It is also easy to inflate, distort or misread.
 
-
+<br>
 
 ## Building the record
 
@@ -22,7 +22,7 @@ A useful record is built in layers. For someone overseeing AI agents, it might i
 
 Credentials make each layer checkable. Systems can issue automatic records as credentials, and attestations are signed by people who hold role credentials of their own.
 
-
+<br>
 
 ## What each kind of evidence can show
 
@@ -35,7 +35,7 @@ Credentials make each layer checkable. Systems can issue automatic records as cr
 
 [Contributionism](https://docs.contributionism.io) adds an important point: a record should keep confirmed facts apart from opinions about a contribution's quality or importance. That Alice approved fourteen payments is a fact. That her oversight was excellent is a judgement, and should be labelled as one, with its author.
 
-
+<br>
 
 ## How records get distorted
 
@@ -46,7 +46,7 @@ Credentials make each layer checkable. Systems can issue automatic records as cr
 
 Checks include requiring evidence for self-reported work, giving more weight to attestations from people outside the person's own team, community reviews by people with no stake in the result, and penalties for attestations later shown to be false.
 
-
+<br>
 
 ## Taking a reputation elsewhere
 
@@ -54,7 +54,7 @@ A person should be able to carry their record, selectively, to another organisat
 
 A record of work is evidence of particular experience, not a complete or permanent judgement of a person's ability. Recognition can outlast the financial and governance rights it once earned, and an old record should not count against someone who has since improved.
 
-
+<br>
 
 ## A route for people building their first record
 
