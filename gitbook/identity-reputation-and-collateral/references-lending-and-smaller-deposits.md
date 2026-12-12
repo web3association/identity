@@ -8,7 +8,7 @@ description: >-
 
 Deposits and collateral protect lenders, landlords and service providers against loss. They also lock up money and shut out people who do not have it. A reliable record of kept agreements could reduce how much collateral some people need, provided the evidence fits the obligation.
 
-
+<br>
 
 ## When a record could stand in for money
 
@@ -16,7 +16,7 @@ Deposits and collateral protect lenders, landlords and service providers against
 * **Lending.** A borrower with a record of repaid loans might borrow with less collateral.
 * **Public services.** [Money](https://money.economy2.org) and [Tax](https://tax.economy2.org) discuss collateral and public-services deposits held in the currency. A resident with a good record might be asked to hold a smaller deposit.
 
-
+<br>
 
 ## Does the evidence fit the obligation?
 
@@ -24,7 +24,7 @@ Alice applies for a tenancy with two kinds of evidence: a former landlord's refe
 
 The first is directly relevant, because it concerns the same kind of obligation. The second shows that she is diligent and was paid, which may suggest she can afford the rent, but says little about how she treats a property. A landlord should give the first more weight. The same holds everywhere: a professional reputation is different evidence from a financial track record, and neither is a guarantee.
 
-
+<br>
 
 ## Assessing a record
 
@@ -34,13 +34,13 @@ The first is directly relevant, because it concerns the same kind of obligation.
 * **Is it relevant?** Whether it concerns the same kind of obligation.
 * **Could it be challenged?** If it is negative, whether the person concerned had a chance to respond.
 
-
+<br>
 
 ## Terms for newcomers
 
 People with no record should not be refused outright. Options include a standard deposit that falls after a period of good conduct, a capped guarantee from someone willing to vouch for them, or credentials carried from elsewhere. [Vouching and communal collateral](vouching-and-communal-collateral.md) looks at the guarantee in detail.
 
-
+<br>
 
 ## Residents' deposits and visitors' bonds
 

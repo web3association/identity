@@ -8,7 +8,7 @@ description: >-
 
 [Nationalism](https://docs.nationalism.io) asks which decisions communities should control. Once a community has authority over a decision, the next question is who may take part and how they show it. Identity cannot answer the first question, but it can make the second cheaper and fairer to answer.
 
-
+<br>
 
 ## Three decisions compared
 
@@ -20,7 +20,7 @@ description: >-
 
 Each decision has a different electorate, and a person can be inside one and outside another, as Maria's case in [types of identity and belonging](../understanding-identity/types-of-identity-and-belonging.md) shows.
 
-
+<br>
 
 ## Who sets the rule
 
@@ -28,7 +28,7 @@ The community making a decision should normally set its own membership rule, wit
 
 The rule should be published before the vote, written in terms that can be checked, and applied the same way to everyone it covers.
 
-
+<br>
 
 ## Proving eligibility with a credential
 
@@ -40,7 +40,7 @@ Once the rule is set, a credential lets each eligible person prove that they mee
 
 The same credential can serve many decisions with different rules, provided each rule can be stated in terms the credential proves, such as residence in a ward, residence in a region for at least six months, or citizenship at 16 or over.
 
-
+<br>
 
 ## Overlapping memberships and people across a boundary
 
@@ -48,7 +48,7 @@ The same credential can serve many decisions with different rules, provided each
 * **People across a boundary.** A commuter who lives outside a town but works in it is affected by its parking rules. Some decisions may give such people a voice, through a consultation open to residents and registered workers, or a separate advisory vote. Employers could issue the credential showing that someone works in the town.
 * **Minorities.** A decision that falls mainly on a minority within the area, such as a language community, may need extra protection: a required consultation, a higher threshold or a right of appeal.
 
-
+<br>
 
 ## Appealing in time
 

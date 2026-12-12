@@ -8,7 +8,7 @@ description: >-
 
 The argument in these pages combines established facts, reasonable inferences and untested proposals. Separating them shows which claims rest on observation, which on modelling or argument, and which still await a trial, and what evidence would change the conclusion.
 
-
+<br>
 
 ## Well established
 
@@ -19,7 +19,7 @@ The argument in these pages combines established facts, reasonable inferences an
 * **Selective disclosure and zero-knowledge proofs work technically.** Standards exist, and the techniques have been deployed in pilots and products.
 * **National digital identity can achieve high take-up**, as Estonia shows, where trust and everyday uses support it.
 
-
+<br>
 
 ## The main proposals tested
 
@@ -32,7 +32,7 @@ The argument in these pages combines established facts, reasonable inferences an
 | Capped guarantees               | Evidence from group lending, including Giné and Karlan's study               | That capped individual guarantees keep repayment high with less pressure             | Losses and pressure on guarantors in practice                       | High losses, or guarantors pressured into pledges they regret                                     |
 | AI agents acting under mandates | Payment mandates and powers of attorney already let others act within limits | That mandate credentials let services accept agents without accepting anonymous bots | Whether services accept agents' mandates, and how misuse is handled | Agents acting beyond their limits, or mandates obtained under pressure                            |
 
-
+<br>
 
 ## Contested
 
@@ -41,7 +41,7 @@ The argument in these pages combines established facts, reasonable inferences an
 * **Delegation.** Whether delegated voting improves decisions or concentrates power.
 * **Reputation systems.** Whether they can resist gaming without becoming intrusive.
 
-
+<br>
 
 ## The strongest objections
 
@@ -50,7 +50,7 @@ The argument in these pages combines established facts, reasonable inferences an
 * **Low participation reflects disengagement, not cost.** Cheaper votes may not bring more participation if people are not interested.
 * **Simpler tools may do as well.** Postal votes, paper references and fixed fees already work and need no new infrastructure.
 
-
+<br>
 
 ## What would change the conclusion
 

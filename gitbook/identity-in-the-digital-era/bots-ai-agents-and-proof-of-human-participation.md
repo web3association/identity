@@ -8,7 +8,7 @@ description: >-
 
 Automated accounts have long been a nuisance online. Capable AI agents change the problem. They can write, talk, solve puzzles and hold conversations well enough to pass as people, and they can also do useful work on people's behalf. The question is no longer only whether something is a bot, but what assurance a particular decision needs.
 
-
+<br>
 
 ## Three different assurances
 
@@ -24,7 +24,7 @@ The three are independent. A unique person may delegate to an agent, a human pre
 | A binding referendum                        | A unique, eligible person, voting once                         |
 | A recurring payment made by an AI assistant | An authorised agent acting within limits set by a known person |
 
-
+<br>
 
 ## Where existing checks are weakening
 
@@ -33,7 +33,7 @@ The three are independent. A unique person may delegate to an agent, a human pre
 * **Voice.** Voice recognition used as a password has been fooled by voice-cloning software.
 * **Writing.** Text can no longer be assumed to come from a person, so a stream of convincing comments says nothing about how many people wrote them.
 
-
+<br>
 
 ## What this means for the proposals here
 

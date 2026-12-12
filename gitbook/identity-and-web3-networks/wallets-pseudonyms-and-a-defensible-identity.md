@@ -8,7 +8,7 @@ description: >-
 
 A wallet is the basic unit of identity on a Web3 network, and it is easy to misunderstand. A wallet signature proves something precise and limited, and most uses of identity need more.
 
-
+<br>
 
 ## What a wallet signature proves
 
@@ -19,13 +19,13 @@ A wallet is a pair of cryptographic keys. Signing a message with the private key
 * that the holder has only one wallet;
 * that the key has not been shared, sold or stolen.
 
-
+<br>
 
 ## One person, many wallets
 
 People have good reasons to hold several wallets: one for savings, one for everyday spending, one for each network they use, and some for privacy. Treating each wallet as a separate person is a mistake, and so is assuming that someone with several wallets is cheating. What matters is whether a decision counts people or holdings. A vote weighted by tax paid can add up the contributions of all a person's wallets, so splitting holdings across wallets gains nothing.
 
-
+<br>
 
 ## Returning participants, distinct people and representatives
 
@@ -35,7 +35,7 @@ People have good reasons to hold several wallets: one for savings, one for every
 | A unique participant         | This is one person who has not taken part already | A credential from a register the community trusts, and a code unique to this purpose |
 | An authorised representative | This wallet may act for an organisation           | A credential from the organisation stating the role, its scope and its term          |
 
-
+<br>
 
 ## A defensible identity
 
@@ -49,7 +49,7 @@ A defensible identity is one that holds up when challenged. In practical terms i
 
 Non-transferable credentials, sometimes called soulbound tokens on Web3 networks, are one tool. They record facts about a holder that cannot be sold to someone else. They need care, because a public and permanent record can follow someone in ways they did not choose, as [accountability without a social credit system](../identity-reputation-and-collateral/accountability-without-a-social-credit-system.md) discusses.
 
-
+<br>
 
 ## When a network needs evidence behind a pseudonym
 

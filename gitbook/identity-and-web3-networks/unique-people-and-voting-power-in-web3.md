@@ -8,7 +8,7 @@ description: >-
 
 Should Web3 networks give each person one vote? [Governance](https://governance.web3treasuries.org) compares the options and scores one person, one vote poorly for networks people can join and leave freely. It favours voting power based on the tax each participant pays to the network, combined with holdings. That also avoids a problem nobody has yet solved at reasonable cost: showing that each account on a global network belongs to a distinct person.
 
-
+<br>
 
 ## Why one person, one vote suits networks poorly
 
@@ -17,7 +17,7 @@ Should Web3 networks give each person one vote? [Governance](https://governance.
 * **Fake accounts.** Equal votes per account invite Sybil attacks, and no method yet shows, at global scale and reasonable cost, that accounts belong to distinct people.
 * **Global electorates.** A network's users may live anywhere, so there is no natural community whose members share a stake in every decision.
 
-
+<br>
 
 ## Designs that would need checks for unique people
 
@@ -26,7 +26,7 @@ Should Web3 networks give each person one vote? [Governance](https://governance.
 * **Spotting one person posing as many delegates.** Delegates who appear independent may be the same person.
 * **Networks that become hard to avoid.** If a network becomes essential infrastructure that people cannot practically leave, the argument shifts towards giving users, not only payers, a guaranteed voice.
 
-
+<br>
 
 ## Political communities compared
 

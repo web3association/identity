@@ -8,7 +8,7 @@ description: >-
 
 Most identity today is either centralised, held by one authority, or federated, where one provider vouches for a person to many services. Both have real strengths, and any alternative has to match them.
 
-
+<br>
 
 ## Centralised identity: one authority keeps the record
 
@@ -27,7 +27,7 @@ Its weaknesses are as clear:
 * **Large stores of data.** A central database is a valuable target. The 2015 breach at the US Office of Personnel Management exposed the records of more than 21 million people, including the fingerprints of about 5.6 million.
 * **Power over people.** The authority can refuse, delay or withdraw recognition, and people have few alternatives.
 
-
+<br>
 
 ## Federated identity: one login, many services
 
@@ -40,7 +40,7 @@ Federated identity lets one provider vouch for a person to other services. Butto
 
 Federation brings convenience, fewer passwords, security handled by specialists, and one check reused many times. It also brings tracking, because the provider sees where each person goes; dependence, because a closed account can cut someone off from everything that relied on it; and concentration, because a few large companies become the identity layer for much of the internet.
 
-
+<br>
 
 ## Why neither is enough on its own
 

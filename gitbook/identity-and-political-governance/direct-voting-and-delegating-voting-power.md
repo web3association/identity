@@ -8,13 +8,13 @@ description: >-
 
 Nobody can follow every decision. Delegation lets people vote directly on what they care about and pass the rest to someone they trust. Identity makes delegation safer by showing who holds each mandate and by stopping votes being counted twice.
 
-
+<br>
 
 ## Alice's choices
 
 Alice votes on the park herself, because she walks past the car park every day and has a clear view. Regional transport plans come up several times a year and involve technical trade-offs, so she delegates her transport votes to a neighbour who follows the subject. When a proposal to close her local station comes up, she overrides the delegation and votes directly on that one decision.
 
-
+<br>
 
 ## Ways to delegate
 
@@ -25,7 +25,7 @@ Alice votes on the park herself, because she walks past the car park every day a
 * **Percentage-weighted.** Split a vote between delegates, for example 60 per cent to one and 40 per cent to another.
 * **Withdrawable.** Take a delegation back at any time, or override it on a single decision by voting directly.
 
-
+<br>
 
 ## What identity adds
 
@@ -34,7 +34,7 @@ Alice votes on the park herself, because she walks past the car park every day a
 * **Duration.** A delegation can carry an end date, so it lapses unless renewed. That protects people who forget they gave one.
 * **Known, accountable delegates.** A delegate's voting record can be public even when the people delegating to them are not, so voters can judge whether to keep delegating.
 
-
+<br>
 
 ## Concentration and accountability
 
@@ -47,7 +47,7 @@ Useful safeguards include:
 * delegations that expire and must be renewed;
 * easy withdrawal, so that a delegate who loses trust loses votes quickly.
 
-
+<br>
 
 ## Delegation markets and vote buying
 

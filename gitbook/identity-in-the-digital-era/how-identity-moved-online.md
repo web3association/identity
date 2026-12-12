@@ -8,7 +8,7 @@ description: >-
 
 For most of history, identity was checked face to face. A shopkeeper recognised a regular customer, a priest recorded a baptism and a clerk compared a signature with one on file. The move online changed what is easy and what is hard.
 
-
+<br>
 
 ## From paper to accounts
 
@@ -18,7 +18,7 @@ For most of history, identity was checked face to face. A shopkeeper recognised 
 * **National electronic identity.** Some countries issue digital identities that work across public and private services. Estonia's, issued since 2002, is used for everything from tax returns to voting, as [national e-ID in practice](../identity-systems-in-practice/estonia-and-india.md) describes.
 * **Persistent pseudonyms and wallets.** Online communities, open-source projects and Web3 networks let people build a reputation under a consistent name that need not be their legal one. A Web3 wallet is a set of cryptographic keys that can sign messages and hold assets, without any company issuing it.
 
-
+<br>
 
 ## The internet had no identity layer
 
@@ -26,13 +26,13 @@ The internet was designed to move data between machines, not to say who is using
 
 In 2005 Kim Cameron, then Microsoft's chief architect of identity, argued in his "Laws of Identity" that the internet had been built without a way of knowing who and what you are connecting to. He set out principles for adding one, including user control and consent, disclosing the minimum needed for a purpose, and limiting who learns what. Those principles anticipated much of what is now called self-sovereign identity.
 
-
+<br>
 
 ## Many accounts, the same facts proved again
 
 The result is a paradox. A typical person has more digital accounts than ever, yet must prove the same facts from scratch again and again: name and address to a new bank, age to a new website, qualifications to a new employer, the right to rent to a new landlord. Each check costs time and money, and each copy of the evidence is another place it can leak from.
 
-
+<br>
 
 ## What became easier, and what became harder
 

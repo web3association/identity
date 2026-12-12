@@ -8,7 +8,7 @@ description: >-
 
 Referendums are expensive, so they are rare. If identity checks could be reused, some of the cost of each vote would fall and communities could ask their members more often. Whether that happens depends on which costs fall, which remain, and what frequent voting does to participation.
 
-
+<br>
 
 ## Consultations and binding referendums
 
@@ -17,7 +17,7 @@ Referendums are expensive, so they are rare. If identity checks could be reused,
 
 The same credential can support both, but the second costs much more to run safely.
 
-
+<br>
 
 ## Where the money goes
 
@@ -34,7 +34,7 @@ The same credential can support both, but the second costs much more to run safe
 
 For scale, the United Kingdom's 2016 referendum on membership of the European Union cost well over £100 million to run. In Estonia, a study of the 2017 local elections found internet voting to be the cheapest of the available voting channels per vote cast.
 
-
+<br>
 
 ## Set-up costs and the cost of each further vote
 
@@ -51,7 +51,7 @@ The result is sensitive to its assumptions:
 
 [A worked pilot](../adoption-and-evaluation/a-worked-pilot.md) proposes measuring these costs in practice.
 
-
+<br>
 
 ## What frequent voting does to participation
 

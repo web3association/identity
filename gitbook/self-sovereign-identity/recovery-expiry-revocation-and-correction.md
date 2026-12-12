@@ -8,7 +8,7 @@ description: >-
 
 Credentials change. People lose phones, move house, finish terms of office and find mistakes in their records. A system that handles these well earns trust. One that handles them badly excludes people at the moments they most need help.
 
-
+<br>
 
 ## Four situations
 
@@ -19,7 +19,7 @@ Credentials change. People lose phones, move house, finish terms of office and f
 | Alice's year overseeing the cooperative's agents ends | Nobody, because the credential states its end date | It still proves she held the role, but no longer grants access | Ask the cooperative to correct the dates if they are wrong     |
 | The council records the wrong address                 | The council corrects it and reissues               | Revoked and replaced                                           | Ask for review by someone independent of the original decision |
 
-
+<br>
 
 ## Recovering access
 
@@ -30,13 +30,13 @@ A credential lives in a wallet protected by keys. If the keys are lost, so is th
 * **Backups.** Encrypted copies held by Alice herself, or by a service she chooses.
 * **Assisted access.** For people who cannot manage keys, a trusted intermediary such as a council office or a charity can hold credentials on their behalf, with clear limits and a record of each use.
 
-
+<br>
 
 ## Restoring access without a second entitlement
 
 Recovery creates a risk. If a lost credential can be replaced, a dishonest person could claim to have lost one and end up with two. The answer is to tie entitlements to the person's entry in the register rather than to the credential. When Alice's replacement is issued, it produces the same codes as the old one for the same purposes, as described in [counting each person once](counting-each-person-once.md). If she has already voted in a consultation, she cannot vote again with the replacement, and the old credential is revoked so it cannot be used either.
 
-
+<br>
 
 ## Expiry and revocation
 
@@ -45,7 +45,7 @@ Recovery creates a risk. If a lost credential can be replaced, a dishonest perso
 
 Expiry is gentler, because the holder knows in advance. Revocation needs safeguards: notice to the holder, reasons, and a way to challenge a revocation that was itself a mistake.
 
-
+<br>
 
 ## When losing a credential would cost a right
 

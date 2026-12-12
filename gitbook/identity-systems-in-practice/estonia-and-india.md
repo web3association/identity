@@ -8,7 +8,7 @@ description: >-
 
 Two countries show what national digital identity can do at scale, and what can go wrong. Estonia is small, with a long-established electronic identity that is used for voting. India's Aadhaar is the largest biometric identity system in the world. Both are described as they stood in 2025.
 
-
+<br>
 
 ## Estonia: e-ID and internet voting
 
@@ -25,7 +25,7 @@ Voters can vote online as often as they like during the voting period, with only
 
 Lessons for a regional pilot: take-up depends on trust built over years and on many everyday uses; re-voting helps against coercion; and internet voting needs independent scrutiny and a paper alternative.
 
-
+<br>
 
 ## India: Aadhaar at scale
 

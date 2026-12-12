@@ -14,7 +14,7 @@ The word identity is used for at least three different things, and many argument
 
 Identity systems mostly deal with the third. They work best when they establish the fact they need and leave the first two alone.
 
-
+<br>
 
 ## One volunteer, four steps
 
@@ -27,7 +27,7 @@ Sam has volunteered at a community food bank for three years and comes back afte
 
 The same distinctions recur throughout these pages. A wallet signature authenticates a key but does not identify a person, as [wallets, pseudonyms and a defensible identity](../identity-and-web3-networks/wallets-pseudonyms-and-a-defensible-identity.md) explains. A residency credential identifies someone as a resident but does not authorise them to spend a council's money. Many failures of identity systems come from treating one of these steps as if it were another.
 
-
+<br>
 
 ## Attributes, identifiers, claims, credentials and permissions
 
@@ -39,7 +39,7 @@ The same distinctions recur throughout these pages. A wallet signature authentic
 
 For any decision it helps to ask which of these it actually needs. A park consultation needs an attribute, residence, proved by a credential, and a way to stop the same person responding twice. It does not need a lifelong identifier.
 
-
+<br>
 
 ## Identity is recognised, not only claimed
 

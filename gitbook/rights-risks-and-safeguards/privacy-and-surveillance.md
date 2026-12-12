@@ -8,7 +8,7 @@ description: >-
 
 Every identity system creates records, and every record can be misused. The design question is who can see what, and how hard it is to combine records into something nobody agreed to.
 
-
+<br>
 
 ## What each party can see in Alice's example
 
@@ -21,7 +21,7 @@ Every identity system creates records, and every record can be misused. The desi
 | The council's permit system          | That an assistant is acting for the permit holder, within its mandate | Her other credentials, or what else the assistant does for her  |
 | Anyone watching a public ledger      | Transactions linked to her wallet                                     | Her identity, unless the wallet has been linked to it elsewhere |
 
-
+<br>
 
 ## How separate records get linked
 
@@ -31,19 +31,19 @@ Every identity system creates records, and every record can be misused. The desi
 * **Public ledgers.** A wallet linked once to a name, through an exchange or a payment, exposes its whole history.
 * **Sharing and sale.** Verifiers can pass on what they learn, legally or not.
 
-
+<br>
 
 ## Verifiers demanding more than they need
 
 Even when credentials support selective disclosure, a verifier can ask for everything, and a person who needs the service may have little choice. Remedies include rules that limit what each kind of verifier may request, wallets that warn users when a request looks excessive, and a way to report verifiers that ask for too much. Under the European Digital Identity Wallet regulation, organisations that want to request data from wallets must register and state what they intend to ask for.
 
-
+<br>
 
 ## Identity checks spreading to new uses
 
 A credential designed for one purpose can become required for others. Age checks spread to news sites, residency credentials become needed in shops, records of past roles become a condition of jobs. Each step may seem reasonable, but together they build the comprehensive tracking the system was meant to avoid. New compulsory uses should need a public decision, as [accountability without a social credit system](../identity-reputation-and-collateral/accountability-without-a-social-credit-system.md) argues.
 
-
+<br>
 
 ## Design choices that reduce the risks
 

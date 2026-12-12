@@ -8,7 +8,7 @@ description: >-
 
 Cooperation is easy among people who know one another and hard among strangers. Identity does much of the work of bridging the gap. It lets people recognise each other over time, remember who kept their word and hold someone to a promise.
 
-
+<br>
 
 ## What each source of trust contributes
 
@@ -18,7 +18,7 @@ Cooperation is easy among people who know one another and hard among strangers. 
 
 Most real trust combines all three. A tenant may be accepted because a letting agent checked their references, a previous landlord vouched for them, and they then pay on time month after month.
 
-
+<br>
 
 ## Small communities and societies of strangers
 
@@ -28,7 +28,7 @@ Large societies cannot rely on personal knowledge. They developed records instea
 
 The proposals in these pages try to keep the reach of records while returning some of the control to the people they describe.
 
-
+<br>
 
 ## Whose word counts
 
@@ -36,7 +36,7 @@ Among strangers, the question becomes whose word is accepted. A passport counts 
 
 Newcomers face a particular problem. Someone who has just moved, just left school or just arrived in a country has no local record, and may be treated as untrustworthy for that reason alone. Good systems give newcomers ways to establish standing quickly: someone willing to vouch for them, a small deposit returned after a period of good conduct, or credentials carried from elsewhere. [References, lending and smaller deposits](../identity-reputation-and-collateral/references-lending-and-smaller-deposits.md) looks at these in practice.
 
-
+<br>
 
 ## People whose lives are poorly documented
 

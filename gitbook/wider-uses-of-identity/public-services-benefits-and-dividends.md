@@ -8,7 +8,7 @@ description: >-
 
 Public services are where identity matters most to most people, and where its failures do most harm. Each service needs to know something different. The questions that run through these pages apply directly: the claim being made, the evidence accepted, who decides and how mistakes are corrected.
 
-
+<br>
 
 ## Three services compared
 
@@ -20,7 +20,7 @@ Public services are where identity matters most to most people, and where its fa
 
 Public-services deposits are discussed in [Money](https://money.economy2.org) and [Tax](https://tax.economy2.org).
 
-
+<br>
 
 ## Uniqueness, residence, entitlement and previous payment
 
@@ -33,13 +33,13 @@ An authority usually needs one or more of four facts:
 
 Asking only for the facts needed keeps checks quicker and less intrusive, and limits how much information each authority holds.
 
-
+<br>
 
 ## Less fraud, without more exclusion
 
 Duplicate claims and impersonation cost public services money, and reliable identity can reduce them. But the evidence from large schemes, discussed in [national e-ID in practice](../identity-systems-in-practice/estonia-and-india.md), shows that stricter checks can also turn away genuine claimants, sometimes with serious consequences. Any reduction in fraud should be weighed against the number of people wrongly refused, as [why online identity is difficult](../identity-in-the-digital-era/why-online-identity-is-difficult.md) explains.
 
-
+<br>
 
 ## A claimant without the usual documents
 

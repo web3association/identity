@@ -10,7 +10,7 @@ With the right safeguards—keeping eligibility separate from ballot secrecy, ma
 
 Every section asks the same three things: what does someone need to prove to take part, who can vouch for it, and what happens if the decision is wrong? [A simple worked example](introduction/a-simple-worked-example.md) follows one person, Alice, through all three uses and shows what each party learns about her and what she can keep separate.
 
-
+<br>
 
 ## What is covered
 
@@ -29,7 +29,7 @@ Every section asks the same three things: what does someone need to prove to tak
 * **Evidence and open questions:** What the evidence establishes, what remains uncertain and what would count against each claim.
 * **Background and resources:** A short history of identity and identification, connections to related resources, a glossary and sources for further reading.
 
-
+<br>
 
 ## What is not covered
 

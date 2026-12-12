@@ -8,7 +8,7 @@ description: >-
 
 Many of the reforms connected to these pages rest on one idea: decisions should be made as close as possible to the people they affect. That needs communities at several levels that can run their own decisions, each with its own membership, without every question going to a national parliament. Identity is part of what makes that practical.
 
-
+<br>
 
 ## Community control at several levels
 
@@ -18,7 +18,7 @@ Many of the reforms connected to these pages rest on one idea: decisions should 
 
 The Law pages on choosing the right level set out three tests for which decisions belong where: who bears the consequences, who has the knowledge to decide well, and whether one answer is needed across a wider area.
 
-
+<br>
 
 ## Plural membership within a nation
 
@@ -28,7 +28,7 @@ How a community verifies cultural or ancestral membership is for that community 
 
 This only works if membership can be shown reliably and privately. A person may belong to several communities at once, such as a town, a regional language community and a professional association, and should be able to prove each membership without revealing the others.
 
-
+<br>
 
 ## How identity makes it practical
 
@@ -39,7 +39,7 @@ This only works if membership can be shown reliably and privately. A person may 
 
 Without this, each community would need its own register, its own polling stations and its own checks, which is one reason most decisions are left to a few large bodies. With it, a community of a few thousand people could hold a binding vote at low cost.
 
-
+<br>
 
 ## Limits
 

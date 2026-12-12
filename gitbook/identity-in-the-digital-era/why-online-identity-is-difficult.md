@@ -8,7 +8,7 @@ description: >-
 
 Whether a person is who they say they are sounds like one question. Online, it is at least four, and each needs a different kind of evidence.
 
-
+<br>
 
 ## Four questions
 
@@ -19,7 +19,7 @@ Whether a person is who they say they are sounds like one question. Online, it i
 
 Most services answer the first question and assume the others. That assumption is where many problems begin.
 
-
+<br>
 
 ## Common problems
 
@@ -31,7 +31,7 @@ Most services answer the first question and assume the others. That assumption i
 * **Account loss and lock-in.** A lost key or a closed account can cut someone off from their history, contacts and income, often with no independent appeal.
 * **Recognition across borders.** A credential trusted in one country, or on one network, may mean nothing in the next.
 
-
+<br>
 
 ## Two kinds of mistake
 

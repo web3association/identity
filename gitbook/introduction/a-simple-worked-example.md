@@ -9,7 +9,7 @@ description: >-
 
 Alice moves to a new region for work. Over the next few months she takes part in four decisions that each need something proved about her. The example follows what each party learns, and what Alice can keep separate. The names and figures are illustrative.
 
-
+<br>
 
 ## A residency credential and a park consultation
 
@@ -21,7 +21,7 @@ Alice votes on the park herself. Regional transport plans come up more often and
 
 The council knows that Alice is a resident, as it did before. The consultation system knows that an eligible resident took part once. Nobody can tell from the credential how she voted.
 
-
+<br>
 
 ## A year overseeing a cooperative's AI agents
 
@@ -29,7 +29,7 @@ Before moving, Alice was appointed by the members of her housing cooperative to 
 
 When Alice applies to oversee the agents of another organisation, she presents the role credential and the two reviews. The organisation learns that a cooperative's members chose her for the role and that two of them vouched for her work. It does not learn her address, how she voted on the park or what she was paid, unless she chooses to show it.
 
-
+<br>
 
 ## A tenancy deposit with a capped guarantee
 
@@ -37,13 +37,13 @@ Alice's new landlord asks for a £500 deposit. Alice shows a reference from her 
 
 The landlord learns what matters for a tenancy: a relevant reference and a capped promise from someone with something at stake. It does not need Alice's record of past roles, which says little about how she looks after a flat.
 
-
+<br>
 
 ## An AI assistant acting within limits
 
 Later, Alice lets an AI assistant handle routine dealings with her new council. She gives it a mandate credential that allows it to renew her residents' parking permit and pay the fee, up to £60 a year, and nothing else. When the assistant applies, the council checks that the mandate was issued by the resident who holds the permit and that the request falls within its limits. The council learns nothing it would not learn from Alice herself, and the assistant cannot use the mandate to vote or to see her other credentials. Alice can withdraw the mandate at any time.
 
-
+<br>
 
 ## What the example shows
 

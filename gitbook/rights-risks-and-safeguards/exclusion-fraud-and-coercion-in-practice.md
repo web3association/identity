@@ -8,7 +8,7 @@ description: >-
 
 Identity systems are often judged by how they work for a typical user. They should also be judged by how they fail. Four people show the most common failures, and what each of them needs.
 
-
+<br>
 
 ## Four people
 
@@ -19,7 +19,7 @@ Identity systems are often judged by how they work for a typical user. They shou
 | Leah's credential is stolen   | Someone uses her phone to collect her monthly benefit payment              | She locks the credential at a counter or by phone                | A new credential, with the stolen payment restored once the theft is confirmed | The payment can be restored, so nothing is lost permanently                      |
 | Femi is pressured to disclose | A partner demands to see Femi's credentials and how Femi voted             | A private in-person vote                                         | A new key, with the old one revoked quietly                                    | Re-voting before the deadline lets Femi cast a private vote                      |
 
-
+<br>
 
 ## Fraud
 
@@ -31,7 +31,7 @@ Identity systems are often judged by how they work for a typical user. They shou
 
 Each has its own defence: revocation, layered checks, analysis of who vouches for whom, penalties for false attestations, and checks that count each person once.
 
-
+<br>
 
 ## Coercion
 
@@ -42,7 +42,7 @@ Coercion is the hardest failure to detect, because the person coerced usually ca
 * in-person routes where a person can act alone;
 * support services that help someone replace their credentials safely.
 
-
+<br>
 
 ## The common principle
 
