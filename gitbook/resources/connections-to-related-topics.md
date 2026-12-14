@@ -1,4 +1,4 @@
-# Connections to related resources
+# Connections to related topics
 
 Identity connects to related topics on three websites. Each connection below is anchored in a specific problem that the other topic raises.
 
