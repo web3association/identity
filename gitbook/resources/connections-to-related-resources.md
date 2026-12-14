@@ -1,6 +1,6 @@
 # Connections to related resources
 
-Identity connects to related resources on three websites. Each connection below is anchored in a specific problem that the other resource raises.
+Identity connects to related topics on three websites. Each connection below is anchored in a specific problem that the other topic raises.
 
 <br>
 
@@ -30,4 +30,4 @@ Identity connects to related resources on three websites. Each connection below 
 
 ## Each case stands on its own
 
-Evidence for one reform does not show that another is right. Each resource sets out its own reasoning, evidence and limitations, and each can be adopted without the others.
+Evidence for one reform does not show that another is right. Each topic sets out its own reasoning, evidence and limitations, and each reform can be adopted without the others.
