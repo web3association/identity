@@ -4,7 +4,7 @@ description: >-
   overseeing AI agents and a capped guarantee.
 ---
 
-# Identity at a glance
+# The argument in brief
 
 A library card is a good place to start. The library recognises a member, accepts evidence that they qualify, grants them borrowing rights and replaces the card if it is lost. Almost nobody else needs to know any of this. The bookshop next door does not need the library's records, and the library does not need to know what its members buy there.
 
@@ -12,7 +12,7 @@ Most of what identity systems do can be described in the same terms. Someone che
 
 <br>
 
-## The argument
+## The argument in seven steps
 
 1. **Identity makes cooperation between strangers possible.** It lets people recognise one another over time, keep agreements and decide things together. See [identity, trust and cooperation](../understanding-identity/identity-trust-and-cooperation.md).
 2. **Online identity is weak.** Accounts are easy to create in bulk, hard to recover and controlled by platforms, and people prove the same facts again and again. See [why online identity is difficult](../identity-in-the-digital-era/why-online-identity-is-difficult.md).
